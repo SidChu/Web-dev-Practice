@@ -1,13 +1,39 @@
 div {
     margin-top: 100px;
+    text-align:center;
 }
 
 .logo {
     display: block;
     width: 300px;
+    margin-right:auto;
+     margin-left:auto;
 }
 
 .search{
     display: block;
     width: 400px;
+    margin-top:40px;
+     margin-right:auto;
+      margin-left:auto;
+      border-radius:24px;
+      border: 1px solid #dfe1e5;
+      line-height:24px;
+      padding-top: 10px;
+      padding-bottom:10px;
+      padding-left: 30px;
+      padding-right:30px;
+
+}
+button{
+   
+    border-radius:4px;
+     padding-top: 5px;
+      padding-bottom:5px;
+      padding-left: 13px;
+      padding-right: 13px;
+    
+       margin-top:30px;
+       background-color: #dfe1e5;
+       border:0px;
 }
